@@ -1,7 +1,7 @@
 {
   "repo": {
-    "timestamp": 1788789244000,
-    "version": 36,
+    "timestamp": 1797761493000,
+    "version": 38,
     "name": "totalcmd",
     "icon": "default-repo-icon.png",
     "address": "https://raw.githubusercontent.com/chrisgch/tca/master/fdroid/repo",
@@ -155,12 +155,12 @@
     },
     {
       "authorName": "Christian Ghisler",
-      "suggestedVersionCode": "99",
+      "suggestedVersionCode": "101",
       "license": "Unknown",
       "name": "TotalCmd-Wifi Transfer",
       "added": 1670143061000,
       "packageName": "com.ghisler.tcplugins.wifitransfer",
-      "lastUpdated": 1733427827000,
+      "lastUpdated": 1797761493000,
       "localized": {
         "en-US": {
           "description": "WiFi transfer plugin and standalone app (does not require Total Commander)\r\n\r\nImportant note: This app does NOT contain any ads. However, it contains a link to Total Commander in the upper right corner if you use a Web Browser to access the files, and this plugin as the server. This is treated as an ad by the Play Store.\r\n\r\nThis plugin/tool supports direct connections via HTTP over WiFi/WLAN between two Android devices, or between Android (Server) and any device or computer with a Web browser or WebDAV client.\r\n\r\nIt creates a local Web+WebDAV server. The server URL can either be scanned as a QR-Code, or entered manually.\r\n\r\nAlthough this is mainly a plugin for Total Commander, it can also be used standalone: Simply select some files in any file manager, or text, or an URL, and then use the \"share\" function to send it to the WiFi plugin. This will start a server and show the URL and QR-Code for the server.\r\n\r\nGreat to transfer data locally between two Android devices without going through the cloud! Your data will never leave your own wireless LAN network.\r\n\r\nNote: Both devices need to be in the same WiFi network. If the sender isn't part of a WiFi network, this tool will offer to create its own access point, or start a WiFi direct connection. Other devices can then connect to this network to transfer data. If you scan the QR-Code from a copy of the WiFi plugin, the connection will be established automatically, and closed automatically when disconnecting.\r\n\r\nUnfortunately Android 10 and newer require the \"Location\" permission to create a WiFi direct server. The app will request this permission only when you try to start a WiFi direct server. It is not needed for normal operation when client and server are on the same network.\r\n\r\nStarting with version 3.4, it's now possible to use a fixed path with user name/password login instead of a random path. It uses DIGEST authentication, so your password is never sent in clear text over the connection. This login method is recommended when connecting regularly to the same device, e.g. when mounting the device as a drive in Windows or MacOS.",
@@ -177,12 +177,12 @@
     },
     {
       "authorName": "Christian Ghisler",
-      "suggestedVersionCode": "25",
+      "suggestedVersionCode": "27",
       "license": "Unknown",
       "name": "Totalcmd-Windows Live OneDrive",
       "added": 1669990375000,
       "packageName": "com.ghisler.tcplugins.WindowsLive",
-      "lastUpdated": 1733427854000,
+      "lastUpdated": 1797761327000,
       "localized": {
         "en-US": {
           "description": "This is a Plugin for Total Commander for Android!\r\nIt does not work standalone!\r\n\r\nDo NOT install if you do not use Total Commander!\r\n\r\nThis plugin allows to access your Windows Live OneDrive cloud drive accounts from Total Commander. You will need a Microsoft account to access OneDrive. Multiple accounts are supported.",
@@ -1255,6 +1255,10 @@
           ],
           [
             "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.ACCESS_LOCAL_NETWORK",
             null
           ]
         ],
@@ -2842,6 +2846,56 @@
     ],
     "com.ghisler.tcplugins.WindowsLive": [
       {
+        "added": 1797761327000,
+        "apkName": "tcandroidwindowslive290.apk",
+        "hash": "aaf43b8aa1208fd9a9e960f8e6e6b7a5a40fa4dc8d4669fbf40d7098e7c79142",
+        "hashType": "sha256",
+        "minSdkVersion": 21,
+        "packageName": "com.ghisler.tcplugins.WindowsLive",
+        "sig": "802e9030d81682201243d153ab0d7f1c",
+        "signer": "e50eb216a57d5eb0b1e67802e783df7b587bdbdc379e3e296f89b49ed32f00fd",
+        "size": 451007,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ]
+        ],
+        "uses-permission-sdk-23": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ]
+        ],
+        "versionCode": 27,
+        "versionName": "2.90"
+      },
+      {
         "added": 1733427854000,
         "apkName": "tcandroidwindowslive280.apk",
         "hash": "a76202b28483417425c2a5ecea7f164a65a0277fea220e6f60acadca756067b7",
@@ -3629,6 +3683,96 @@
       }
     ],
     "com.ghisler.tcplugins.wifitransfer": [
+      {
+        "added": 1797761493000,
+        "apkName": "tcandroidwifi46.apk",
+        "hash": "a973e296f6b44556907d26d4f173d6a8beae3f9bdbf989fef2b167d823fb7c8b",
+        "hashType": "sha256",
+        "minSdkVersion": 21,
+        "packageName": "com.ghisler.tcplugins.wifitransfer",
+        "sig": "802e9030d81682201243d153ab0d7f1c",
+        "signer": "e50eb216a57d5eb0b1e67802e783df7b587bdbdc379e3e296f89b49ed32f00fd",
+        "size": 736959,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "com.android.launcher.permission.INSTALL_SHORTCUT",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ]
+        ],
+        "uses-permission-sdk-23": [
+          [
+            "android.permission.CHANGE_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.WRITE_SETTINGS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            32
+          ],
+          [
+            "android.permission.NEARBY_WIFI_DEVICES",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.ACCESS_LOCAL_NETWORK",
+            null
+          ]
+        ],
+        "versionCode": 101,
+        "versionName": "4.6"
+      },
       {
         "added": 1733427827000,
         "apkName": "tcandroidwifi45.apk",
